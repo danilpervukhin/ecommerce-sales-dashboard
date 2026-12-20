@@ -1,6 +1,6 @@
 # E-commerce Sales Dashboard (Looker Studio + BigQuery)
 
-An interactive 3-page sales dashboard built in **Looker Studio** on top of **Google BigQuery**, using the public [TheLook e-commerce dataset](https://console.cloud.google.com/marketplace/product/bigquery-public-data/thelook-ecommerce). A Tableau version built on the same data is coming next.
+An interactive 3-page sales dashboard built in **Looker Studio** on top of **Google BigQuery**, using the public [TheLook e-commerce dataset](https://console.cloud.google.com/marketplace/product/bigquery-public-data/thelook-ecommerce).
 
 **🔗 Live report:** [TheLook E-commerce Performance (Looker Studio)](https://lookerstudio.google.com/reporting/41d2ccfd-8900-4c65-a500-7d6b7938a765)
 
@@ -80,7 +80,6 @@ ecommerce-sales-dashboard/
 │   └── sql/
 │       └── thelook_order_items.sql
 ├── screenshots/                # full-resolution page captures
-├── tableau/                    # Tableau version (in progress)
 └── LICENSE
 ```
 

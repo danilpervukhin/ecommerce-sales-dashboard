@@ -27,11 +27,3 @@ __pycache__/
 *.pem
 *service-account*.json
 credentials*.json
-
-# Tableau: large data extracts and backups
-# (keep .twb / .twbx workbooks; extracts can exceed GitHub's 100 MB limit)
-*.hyper
-*.tde
-*.twbr
-Bookmarks/
-Logs/
